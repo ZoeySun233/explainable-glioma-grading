@@ -54,7 +54,7 @@ pip install ucimlrepo==0.0.7 shap==0.48.0 seaborn==0.13.2 joblib==1.5.1 scikit-l
 
 The workflow also uses NumPy, pandas and Matplotlib. Internet access is required to retrieve the UCI dataset. The random seed is fixed at 42.
 
-Running the notebook generates figures, evaluation tables, a trained model and a report in `artifacts/` (or `/content/artifacts` in Colab). These generated files are not required to run the project. Patient-level prediction exports and individual explanations should not be redistributed unnecessarily.
+Running the notebook generates figures, evaluation tables, a trained model and a report in `artifacts/` (or `/content/artifacts` in Colab). These generated files are not required to run the project.
 
 ## Limitations
 
